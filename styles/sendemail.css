@@ -1,0 +1,40 @@
+.scroll-css {
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 20px;
+    
+    
+}
+
+.scroll-css::-webkit-scrollbar {
+    width: auto;
+  }
+      
+  .scroll-css::-webkit-scrollbar-thumb {
+    background-color: #ccc; 
+  }
+      
+  .scroll-css::-webkit-scrollbar-thumb:hover {background-color: #9D4D5D; /* Color of the scrollbar thumb on hover */}
+      
+  .scroll-css::-webkit-scrollbar-thumb:vertical {
+    border-radius: 8px; /* Border radius of the horizontal scrollbar thumb */
+  }
+  
+
+  .emailjs-button {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+   
+}
+  .emailjs-button:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+   transform: translateY(-2px);
+   
+}
+
+
+  
+     
+.try:focus {
+  border-color: #9D4D5D !important;
+  outline: none;
+}

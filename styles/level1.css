@@ -1,0 +1,8 @@
+.level-1 {
+    border-radius:8px;
+    /* background-color:#ccc; */
+    color:gray;
+    padding:0px;
+    display: flex;
+    flex-direction: column;
+}

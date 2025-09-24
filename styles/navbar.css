@@ -1,0 +1,101 @@
+.nav-links {
+    position: relative;
+    display: inline-block;
+    font-weight: 600;
+  }
+  
+  .nav-links::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px; /* Adjust the position of the underline */
+    width: 100%;
+    height: 2px; /* Adjust the thickness of the underline */
+    background-color: rgb(113, 128, 150);
+    transform: scaleX(0); /* Initially hide the underline */
+    transform-origin: left;
+    transition: transform 0.3s; /* Add a smooth transition effect */
+  }
+  
+  .nav-links:hover::after {
+    transform: scaleX(1); /* Show the underline on hover */
+  }
+  
+  .nav-sign-in:hover {
+    background-color: #ccc;
+  }
+
+/* .nav-sign-in-logo:hover {
+  text-decoration: underline;
+  
+} */
+
+
+.nav-sign-in-logo::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px; /* Adjust the position of the underline */
+  width: 100%;
+  height: 2px; /* Adjust the thickness of the underline */
+  background-color: #ccc;
+  transform: scaleX(0); /* Initially hide the underline */
+  transform-origin: left;
+  transition: transform 0.3s; /* Add a smooth transition effect */
+}
+
+.nav-sign-in-logo:hover::after {
+  transform: scaleX(1);
+}
+
+.sign-in-text {
+  font-weight: 600;
+  color: rgb(113, 128, 150);
+}
+
+/* .nav-get-started {
+  border: 2px solid rgb(113, 128, 150);
+  
+  background-color: rgb(113, 128, 150);
+  color: white;
+  padding: 10px;
+} */
+
+/* .nav-get-started {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: rgb(113, 128, 150);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  transition: background-color 0.3s ease;
+}
+
+.nav-get-started:hover {
+  background-color: rgb(113, 128, 150);
+} */
+
+.nav-get-started {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #9D4D5D; 
+  color: #fff;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nav-get-started:hover {
+  background-color: rgb(147, 156, 172); 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.hovering {
+    color: rgb(147, 156, 172);
+}
+.hovering:hover {
+    color: white;
+    background-color: #9D4D5D;
+}
+

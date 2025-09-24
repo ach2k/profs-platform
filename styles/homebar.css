@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito&display=swap');
+
+.li-homebar{
+    background-color: white;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    color: #9D4D5D;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    font-size: 20px;
+    text-align: center;
+    width: 200px;
+    
+}
+
+.li-homebar:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+    color:  rgb(113, 128, 150);
+}
+
+
+.homebar-icons {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color: #9D4D5D;
+  }
+
+
+  .homebar-icons > svg {
+    color: inherit;
+  }
+  .li-homebar:hover .homebar-icons > svg {
+    fill: rgb(113, 128, 150);
+  }
+
+
+  .homebar-icons {
+    font-size: 36px;
+  }
+
+  @media (max-width: 768px) {
+    .flex.space-x-8.md\:ml-8.mx-3.justify-center {
+      /* Change flex layout to wrap items and justify center */
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 504px) {
+    .special-bar {
+      padding-left: 10px;
+    }
+  }
+  
+  
+  
+
+  
+  @media (max-width: 640px) {
+    .li-homebar {
+      width: 150px; /* Adjust the width as needed */
+      font-size: 16px; /* Adjust the font size as needed */
+    }
+  }
+  
+ 
+
+
+
+
+
+  
+  
